@@ -1,0 +1,15 @@
+name: pure_p
+kp: 2.0
+yaw_kp: 1.5
+update_dt: 0.1
+velocity_lower: [-0.5, -0.4, -0.5]
+velocity_upper: [1.0, 0.4, 0.5]
+command_acceleration: [0.6, 0.6, 1.0]
+position_tolerance: 0.1
+yaw_tolerance: 0.17453292519943295
+
+# Continuous references on the complete translating path block.
+lookahead_m: 0.1
+corner_deviation_m: 0.03
+heading_window_m: 0.3
+heading_speed_scaling: true

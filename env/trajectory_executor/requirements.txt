@@ -1,0 +1,3 @@
+# Versions exercised with the released MJLab ONNX model and TOPPRA reference.
+toppra==0.6.3
+-r onnxruntime.txt

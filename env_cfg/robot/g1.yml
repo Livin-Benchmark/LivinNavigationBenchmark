@@ -1,0 +1,7 @@
+robots:
+  - robot_type: humanoid
+    robot_name: g1
+    coupled: false
+    need_planner: false
+    default_root_pos: [0.0, 0.0, 0.76]
+    default_root_rot: [1.0, 0.0, 0.0, 0.0]

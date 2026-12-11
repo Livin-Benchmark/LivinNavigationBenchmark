@@ -1,0 +1,10 @@
+version: livin-episode-v1
+light_intensity_scope: all_active
+heading_delta_degrees: [0.0, 0.0]
+light_intensity_scale: [1.0, 1.0]
+white_light_temperature_kelvin: null
+position_randomization:
+  radius_m: 0.0
+light_paths: []
+render_settings:
+  /rtx/post/histogram/enabled: false

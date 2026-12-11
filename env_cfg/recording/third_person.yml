@@ -1,0 +1,15 @@
+# Recording only; policy observation cameras use env_cfg/camera/.
+# B3: fixed world azimuth, translating with the robot (not rotating with its yaw).
+resolution: [640, 480]
+clipping_range: [0.05, 100.0]
+max_fps: 10
+horizontal_distance_m: 1.2
+pitch_degrees: 45.0
+azimuth_degrees: -60.0
+target_height_offset_m: -0.02
+# Native Camera API stage-unit values used by the inspected B3 render.
+# Pinhole perspective uses their ratio; these are not millimetre labels.
+horizontal_aperture: 36.0
+focal_length: 24.0
+obstacle_margin_m: 0.2
+minimum_boom_length_m: 0.1

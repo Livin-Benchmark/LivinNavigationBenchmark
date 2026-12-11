@@ -1,0 +1,12 @@
+name: groot_wbc
+arm_joint_pos:
+  left_shoulder_roll_joint: 0.0
+  right_shoulder_roll_joint: 0.0
+  left_elbow_joint: 1.47
+  right_elbow_joint: 1.47
+source: third_party/groot_wbc
+balance_model: checkpoints/groot_wbc/GR00T-WholeBodyControl-Balance.onnx
+walk_model: checkpoints/groot_wbc/GR00T-WholeBodyControl-Walk.onnx
+initialization_steps: 100
+# Clear the floor with the current G1 asset and GR00T-WBC initial joint pose.
+root_height: 0.82

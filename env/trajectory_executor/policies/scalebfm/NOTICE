@@ -1,0 +1,12 @@
+This adapter uses the official ScaleBFM inference implementation from
+https://github.com/zengweishuai/ScaleBFM
+revision abd6f17c02fe0baabc14709feb8d9ea4959aa621.
+
+The upstream model definitions are installed as external resources and loaded
+unchanged. They are not copied into this adapter. The installer preserves the
+upstream README and the included Unitree asset license at its original path.
+That asset license is not presented as a license for the complete ScaleBFM
+project; the pinned checkout contains no top-level project LICENSE file.
+
+The official checkpoint is provided by WeishuaiZeng/ScaleBFM on Hugging Face.
+Source and checkpoint SHA-256 values are recorded in manifest.py.

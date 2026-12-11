@@ -1,0 +1,9 @@
+# Simulation seconds allowed per metre of the authored XY route.
+seconds_per_meter: 20.0
+wall_time_multiplier: 5.0
+fall_detection:
+  height_enter_m: 0.40
+  up_enter: 0.40
+
+# PointNav only: end normally after this many consecutive sub-tolerance actions.
+pointnav_small_action_limit: 3

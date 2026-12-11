@@ -1,0 +1,5 @@
+fields:
+  color:
+    rgb_capture: {type: rgb}
+  depth:
+    depth_capture: {type: distance_to_image_plane}

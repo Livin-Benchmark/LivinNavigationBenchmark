@@ -1,0 +1,44 @@
+# Named navigation views, relative to the robot torso. Euler angles are intrinsic
+# XYZ degrees (R_x @ R_y @ R_z); CameraManager converts the optical axis to +X.
+# front/left/back/right are pitched 15 deg downward with zero horizon roll.
+preset_catalog: presets
+front:
+  camera:
+    type: Gemini_345Lg
+    mesh: pinhole
+    camera_axes: world
+    mount_link: robot0/torso_link
+    pos: [0.12, 0.0, 0.35]
+    ori: [0.0, 15.0, 0.0]
+left:
+  camera:
+    type: Gemini_345Lg
+    mesh: pinhole
+    camera_axes: world
+    mount_link: robot0/torso_link
+    pos: [0.0, 0.2, 0.35]
+    ori: [-15.0, 0.0, 90.0]
+back:
+  camera:
+    type: Gemini_345Lg
+    mesh: pinhole
+    camera_axes: world
+    mount_link: robot0/torso_link
+    pos: [-0.2, 0.0, 0.35]
+    ori: [0.0, -15.0, 180.0]
+right:
+  camera:
+    type: Gemini_345Lg
+    mesh: pinhole
+    camera_axes: world
+    mount_link: robot0/torso_link
+    pos: [0.0, -0.2, 0.35]
+    ori: [15.0, 0.0, -90.0]
+down:
+  camera:
+    type: Gemini_345Lg
+    mesh: pinhole
+    camera_axes: world
+    mount_link: robot0/torso_link
+    pos: [0.12, 0.0, 0.35]
+    ori: [0.0, 30.0, 0.0]

@@ -1,0 +1,9 @@
+name: scalebfm
+source: third_party/scalebfm
+model: checkpoints/scalebfm/model_22200.pt
+metadata: checkpoints/scalebfm/metadata.json
+mode_table: checkpoints/scalebfm/mode_table.pt
+device: cpu
+trace: true
+initialization_steps: 100
+root_height: 0.76

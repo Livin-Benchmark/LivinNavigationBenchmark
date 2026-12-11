@@ -1,0 +1,5 @@
+name: unitree_lab
+deploy_config: checkpoints/unitree_lab/deploy.yaml
+model: checkpoints/unitree_lab/policy.onnx
+initialization_steps: 100
+root_height: 0.84

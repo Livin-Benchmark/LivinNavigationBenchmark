@@ -1,0 +1,5 @@
+name: dynamic_goal
+lookahead: 0.8
+corner_radius: 0.5
+goal_update_dt: 0.2
+position_tolerance: 0.1

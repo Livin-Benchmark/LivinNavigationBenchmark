@@ -1,0 +1,131 @@
+#usda 1.0
+# Navigation hand pose for the SONIC G1 asset; upstream geometry is referenced below.
+# Both fixed thumbs fold inward; visual/collision transforms and merged wrist inertia agree.
+(
+    defaultPrim = "g1"
+    subLayers = [
+        @g1_visual_materials.usda@,
+        @../../../../Assets/robots/g1/usd/g1.usd@
+    ]
+)
+
+over "g1"
+{
+    over "left_wrist_yaw_link"
+    {
+        point3f physics:centerOfMass = (0.10273729, -0.0016586102, -0.0000891925)
+        float3 physics:diagonalInertia = (0.0005896233, 0.0019183614, 0.002114998)
+        quatf physics:principalAxes = (-0.70585155, 0.70769364, 0.019921359, -0.023376176)
+
+        over "visuals" (
+            instanceable = false
+        )
+        {
+            over "left_hand_thumb_1_link"
+            {
+                matrix4d xformOp:transform = ( (0.5403023058681398, 0.8414709848078965, 0, 0), (-0.8414709848078965, 0.5403023058681398, 0, 0), (0, 0, 1, 0), (0.0645, -0.016300000000000002, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "left_hand_thumb_2_link"
+            {
+                matrix4d xformOp:transform = ( (-0.5885011172553457, 0.8084964038195903, 0, 0), (-0.8084964038195903, -0.5885011172553457, 0, 0), (0, 0, 1, 0), (0.10303937110420167, -0.0410458456087608, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        over "collisions" (
+            instanceable = false
+        )
+        {
+            over "left_hand_thumb_1_link"
+            {
+                matrix4d xformOp:transform = ( (0.5403023058681398, 0.8414709848078965, 0, 0), (-0.8414709848078965, 0.5403023058681398, 0, 0), (0, 0, 1, 0), (0.0645, -0.016300000000000002, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "left_hand_thumb_2_link"
+            {
+                matrix4d xformOp:transform = ( (-0.5885011172553457, 0.8084964038195903, 0, 0), (-0.8084964038195903, -0.5885011172553457, 0, 0), (0, 0, 1, 0), (0.10303937110420167, -0.0410458456087608, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        over "left_hand_palm_link"
+        {
+            over "left_hand_thumb_0_link"
+            {
+                over "left_hand_thumb_1_link"
+                {
+                    matrix4d xformOp:transform = ( (0.5403023058681398, 0.8414709848078965, 0, 0), (-0.8414709848078965, 0.5403023058681398, 0, 0), (0, 0, 1, 0), (-0.0025, -0.0193, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    over "left_hand_thumb_2_link"
+                    {
+                        matrix4d xformOp:transform = ( (0.36235775447667357, 0.9320390859672264, 0, 0), (-0.9320390859672264, 0.36235775447667357, 0, 0), (0, 0, 1, 0), (0, -0.0458, 0, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+                }
+            }
+        }
+    }
+
+    over "right_wrist_yaw_link"
+    {
+        point3f physics:centerOfMass = (0.10273729, 0.0016586102, -0.0000891925)
+        float3 physics:diagonalInertia = (0.0005896233, 0.0019183614, 0.002114998)
+        quatf physics:principalAxes = (0.70769364, -0.70585155, 0.023376176, -0.019921359)
+
+        over "visuals" (
+            instanceable = false
+        )
+        {
+            over "right_hand_thumb_1_link"
+            {
+                matrix4d xformOp:transform = ( (0.5403023058681398, -0.8414709848078965, 0, 0), (0.8414709848078965, 0.5403023058681398, 0, 0), (0, 0, 1, 0), (0.0645, 0.016300000000000002, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "right_hand_thumb_2_link"
+            {
+                matrix4d xformOp:transform = ( (-0.5885011172553457, -0.8084964038195903, 0, 0), (0.8084964038195903, -0.5885011172553457, 0, 0), (0, 0, 1, 0), (0.10303937110420167, 0.0410458456087608, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        over "collisions" (
+            instanceable = false
+        )
+        {
+            over "right_hand_thumb_1_link"
+            {
+                matrix4d xformOp:transform = ( (0.5403023058681398, -0.8414709848078965, 0, 0), (0.8414709848078965, 0.5403023058681398, 0, 0), (0, 0, 1, 0), (0.0645, 0.016300000000000002, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            over "right_hand_thumb_2_link"
+            {
+                matrix4d xformOp:transform = ( (-0.5885011172553457, -0.8084964038195903, 0, 0), (0.8084964038195903, -0.5885011172553457, 0, 0), (0, 0, 1, 0), (0.10303937110420167, 0.0410458456087608, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        over "right_hand_palm_link"
+        {
+            over "right_hand_thumb_0_link"
+            {
+                over "right_hand_thumb_1_link"
+                {
+                    matrix4d xformOp:transform = ( (0.5403023058681398, -0.8414709848078965, 0, 0), (0.8414709848078965, 0.5403023058681398, 0, 0), (0, 0, 1, 0), (-0.0025, 0.0193, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    over "right_hand_thumb_2_link"
+                    {
+                        matrix4d xformOp:transform = ( (0.36235775447667357, -0.9320390859672264, 0, 0), (0.9320390859672264, 0.36235775447667357, 0, 0), (0, 0, 1, 0), (0, 0.0458, 0, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+                }
+            }
+        }
+    }
+}

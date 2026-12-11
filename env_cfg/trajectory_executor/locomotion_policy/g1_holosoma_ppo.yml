@@ -1,0 +1,5 @@
+name: holosoma
+model: checkpoints/holosoma/ppo_g1_29dof.onnx
+deploy_config: checkpoints/holosoma/ppo_g1_29dof.deployment.json
+initialization_steps: 100
+root_height: 0.76

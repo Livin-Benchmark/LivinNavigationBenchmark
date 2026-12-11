@@ -1,0 +1,39 @@
+defaults:
+  frequency: -1
+  mount_position: [0.0, 0.0, 1.0]
+  mount_orientation: [1.0, 0.0, 0.0, 0.0]  # quaternion (w, x, y, z)
+  lens_distortion_model: pinhole
+
+models:
+  Gemini_345Lg:
+    resolution: [640, 480]
+    focal_length: 10.0
+    horizontal_aperture: 22.212
+    vertical_aperture: 14.266
+    clipping_range: [0.005, 10.0]
+  third_view:
+    resolution: [640, 480]
+    focal_length: 13.0
+    horizontal_aperture: 20.955
+    vertical_aperture: 15.71625
+    clipping_range: [0.005, 10.0]
+  d435:
+    resolution: [640, 480]
+    focal_length: 13.0
+    horizontal_aperture: 20.955
+    vertical_aperture: 15.71625
+    clipping_range: [0.0001, 10.0]
+  large_d435:
+    resolution: [640, 480]
+    focal_length: 16.95
+    horizontal_aperture: 20.955
+    vertical_aperture: 15.716
+    clipping_range: [0.005, 10.0]
+
+meshes:
+  pinhole: &pinhole
+    camera_axes: usd
+    collision: false
+    position: [0.0, 0.0, 0.0]
+    orientation: [1.0, 0.0, 0.0, 0.0]
+  d435: *pinhole

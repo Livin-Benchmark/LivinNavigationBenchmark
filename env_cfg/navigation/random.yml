@@ -1,0 +1,18 @@
+# Episode conditions. Sampling occurs once, before the first observation.
+version: livin-episode-v1
+heading_delta_degrees: [-15.0, 15.0]
+light_intensity_scope: all_active
+light_intensity_scale: [0.5, 1.5]
+white_light_temperature_kelvin: [4500, 7500]
+position_randomization:
+  radius_m: 0.15
+  max_attempts: 32
+  clearance_m: 0.03
+  floor_tolerance_m: 0.02
+  support_spacing_m: 0.05
+# Preserves authored RGB, transforms, shadows and off lights; null preserves temperature.
+# An empty list selects all nonzero, visible authored lights; temperature only affects white RGB lights.
+light_paths: []
+# Fixed rendering exposure; never compensate for a sampled light intensity.
+render_settings:
+  /rtx/post/histogram/enabled: false

@@ -1,0 +1,15 @@
+sole_colliders:
+- left_ankle_roll_link/collisions/mesh_0/capsule
+- left_ankle_roll_link/collisions/mesh_1/capsule
+- left_ankle_roll_link/collisions/mesh_2/capsule
+- left_ankle_roll_link/collisions/mesh_3/capsule
+- left_ankle_roll_link/collisions/mesh_4/capsule
+- left_ankle_roll_link/collisions/mesh_5/capsule
+- left_ankle_roll_link/collisions/mesh_6/capsule
+- right_ankle_roll_link/collisions/mesh_0/capsule
+- right_ankle_roll_link/collisions/mesh_1/capsule
+- right_ankle_roll_link/collisions/mesh_2/capsule
+- right_ankle_roll_link/collisions/mesh_3/capsule
+- right_ankle_roll_link/collisions/mesh_4/capsule
+- right_ankle_roll_link/collisions/mesh_5/capsule
+- right_ankle_roll_link/collisions/mesh_6/capsule

@@ -1,0 +1,113 @@
+#usda 1.0
+# Visual materials from GR00T robot_description/urdf/g1/main.urdf.
+(
+    defaultPrim = "g1"
+)
+
+over "g1" (
+    prepend apiSchemas = ["MaterialBindingAPI", "CollectionAPI:black", "CollectionAPI:dark", "CollectionAPI:white"]
+)
+{
+    rel collection:black:includes = [
+        </g1/left_ankle_pitch_link/visuals>,
+        </g1/left_ankle_roll_link/visuals>,
+        </g1/left_wrist_pitch_link/visuals>,
+        </g1/left_wrist_roll_link/visuals>,
+        </g1/left_wrist_yaw_link/visuals>,
+        </g1/pelvis/visuals>,
+        </g1/right_ankle_pitch_link/visuals>,
+        </g1/right_ankle_roll_link/visuals>,
+        </g1/right_wrist_pitch_link/visuals>,
+        </g1/right_wrist_roll_link/visuals>,
+        </g1/right_wrist_yaw_link/visuals>
+    ]
+    rel material:binding:collection:black = [</g1.collection:black>, </g1/UrdfMaterials/black>] (
+        bindMaterialAs = "strongerThanDescendants"
+    )
+
+    rel collection:dark:includes = [
+        </g1/left_hip_pitch_link/visuals>,
+        </g1/right_hip_pitch_link/visuals>,
+        </g1/torso_link/visuals/head_link>,
+        </g1/torso_link/visuals/logo_link>
+    ]
+    rel material:binding:collection:dark = [</g1.collection:dark>, </g1/UrdfMaterials/dark>] (
+        bindMaterialAs = "strongerThanDescendants"
+    )
+
+    rel collection:white:includes = [
+        </g1/left_elbow_link/visuals>,
+        </g1/left_hip_roll_link/visuals>,
+        </g1/left_hip_yaw_link/visuals>,
+        </g1/left_knee_link/visuals>,
+        </g1/left_shoulder_pitch_link/visuals>,
+        </g1/left_shoulder_roll_link/visuals>,
+        </g1/left_shoulder_yaw_link/visuals>,
+        </g1/right_elbow_link/visuals>,
+        </g1/right_hip_roll_link/visuals>,
+        </g1/right_hip_yaw_link/visuals>,
+        </g1/right_knee_link/visuals>,
+        </g1/right_shoulder_pitch_link/visuals>,
+        </g1/right_shoulder_roll_link/visuals>,
+        </g1/right_shoulder_yaw_link/visuals>,
+        </g1/torso_link/visuals/torso_link_rev_1_0>,
+        </g1/waist_roll_link/visuals>,
+        </g1/waist_yaw_link/visuals>
+    ]
+    rel material:binding:collection:white = [</g1.collection:white>, </g1/UrdfMaterials/white>] (
+        bindMaterialAs = "strongerThanDescendants"
+    )
+
+    # RTX needs individual bindings for the head, logo and torso in this merged visual.
+    over "torso_link"
+    {
+        over "visuals" (
+            instanceable = false
+        )
+        {
+        }
+    }
+
+    def Scope "UrdfMaterials"
+    {
+        def Material "black"
+        {
+            token outputs:mdl:surface.connect = </g1/UrdfMaterials/black/Shader.outputs:out>
+            def Shader "Shader"
+            {
+                uniform token info:implementationSource = "sourceAsset"
+                uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+                uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+                color3f inputs:diffuse_color_constant = (0.05, 0.05, 0.05)
+                token outputs:out
+            }
+        }
+
+        def Material "dark"
+        {
+            token outputs:mdl:surface.connect = </g1/UrdfMaterials/dark/Shader.outputs:out>
+            def Shader "Shader"
+            {
+                uniform token info:implementationSource = "sourceAsset"
+                uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+                uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+                color3f inputs:diffuse_color_constant = (0.2, 0.2, 0.2)
+                token outputs:out
+            }
+        }
+
+        def Material "white"
+        {
+            token outputs:mdl:surface.connect = </g1/UrdfMaterials/white/Shader.outputs:out>
+            def Shader "Shader"
+            {
+                uniform token info:implementationSource = "sourceAsset"
+                uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+                uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+                color3f inputs:diffuse_color_constant = (0.7, 0.7, 0.7)
+                token outputs:out
+            }
+        }
+
+    }
+}

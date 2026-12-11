@@ -1,0 +1,5 @@
+name: holosoma
+model: checkpoints/holosoma/fastsac_g1_29dof.onnx
+deploy_config: checkpoints/holosoma/fastsac_g1_29dof.deployment.json
+initialization_steps: 100
+root_height: 0.76

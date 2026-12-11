@@ -1,0 +1,8 @@
+name: cat
+source: third_party/cat
+deploy_config: checkpoints/cat/config.json
+model: checkpoints/cat/policy.onnx
+field_update_dt: 0.2
+ground_filter_height: 0.10  # Native obstacle-map ground rejection above floor_z (m).
+initialization_steps: 0
+root_height: 0.8

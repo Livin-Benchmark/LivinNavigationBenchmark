@@ -1,0 +1,58 @@
+# Python
+**/__pycache__/
+**/*.egg-info
+.ruff_cache/
+
+# Downloaded assets (populated by scripts/init_assets.sh)
+Assets/
+Assets
+
+# Evaluation + smoke run outputs
+eval_result/
+smoke_results/
+docker/smoke_logs/
+data/
+
+# Local scratch
+Dev/
+ignore/
+.cache/
+
+# Editor / agent scratch (never committed)
+.cursor/
+.claude/*
+!.claude/skills
+Untitled
+
+# Local SONIC weights and compiled planner
+/checkpoints/sonic/
+# Local runtime environments, tools, and generated records
+/runtime/
+/outputs/
+
+# Local robot locomotion policy resources
+/checkpoints/unitree_mjlab/
+/checkpoints/unitree_lab/
+/checkpoints/groot_wbc/
+/third_party/groot_wbc
+/third_party/cat
+/checkpoints/cat/
+/checkpoints/holosoma/
+
+# ScaleBFM deployment source and weights
+/third_party/scalebfm/
+/checkpoints/scalebfm/
+
+# Interactive agent framework checkouts and generated harness environments
+/third_party/uni_robot_agent/
+/third_party/embodied_first_exam/
+
+# Local build outputs, test run archives, and bulk imported datasets
+/third_party/sonic_adapter/build/
+/tests/outputs/
+
+# Task dataset (managed separately, not in git)
+/task/
+/checkpoints/
+/tests/anomaly_viewer/
+/tests/outputs/

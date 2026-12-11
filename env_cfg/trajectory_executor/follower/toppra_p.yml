@@ -1,0 +1,24 @@
+name: toppra_p
+velocity_lower:
+- -0.5
+- -0.4
+- -0.5
+velocity_upper:
+- 1.0
+- 0.4
+- 0.5
+command_acceleration:
+- 0.6
+- 0.6
+- 1.0
+reference_accel_mps2: 0.3
+reference_yaw_accel_rad_s2: 1.5
+kp: 1.2
+yaw_kp: 1.2
+update_dt: 0.1
+geometry_spacing: 0.1
+toppra_grid_points: 2001
+position_tolerance: 0.1
+yaw_tolerance: 0.17453292519943295
+linear_velocity_tolerance: 0.1
+angular_velocity_tolerance: 0.1
